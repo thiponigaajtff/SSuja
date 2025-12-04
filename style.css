@@ -1,0 +1,19 @@
+@import '@fontsource/playfair-display';
+@import '@fontsource/lato';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+}
+
+body {
+  background-color: #fdfbf7; /* Warm off-white background */
+}
